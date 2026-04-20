@@ -1,0 +1,20 @@
+{
+  "name": "claude-code-plugin-demo",
+  "description": "日本語Claude Code向けの汎用Skillsコレクション（ライティング・深掘り・リサーチ・議事録・1on1・週次レビュー）",
+  "owner": {
+    "name": "Yuto Takagi",
+    "email": "yutotkg.1040@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "yacchaba-skills",
+      "description": "日本語業務で即使える7つの汎用Skill集",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "Yuto Takagi",
+        "email": "yutotkg.1040@gmail.com"
+      }
+    }
+  ]
+}
